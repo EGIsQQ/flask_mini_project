@@ -1,0 +1,4 @@
+<h1>Bce кандидаты</h1>
+{% for item in items %}
+    <p><a href='/candidate/{{items.index(item)+1}}'>{{item}}</a></p>
+{% endfor %}

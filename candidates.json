@@ -1,0 +1,66 @@
+
+[
+  {
+    "id": 1,
+    "name": "Adela Hendricks",
+    "picture": "https://otvet.imgsmail.ru/download/56269486_9c615e25f592244cba866fc56a38a2ef.jpg",
+    "position": "Go разработчик",
+    "gender": "female",
+    "age": 40,
+    "skills": "go, python"
+  },
+  {
+    "id": 2,
+    "name": "Adela Torres",
+    "picture": "https://ru.visafoto.com/img/docs/ng_nnpc_recruitment.jpg",
+    "position": "Delphi developer",
+    "gender": "female",
+    "age": 26,
+    "skills": "Delphi, pascal, fortran, basic"
+  },
+  {
+    "id": 3,
+    "name": "Burt Stein",
+    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeXS7BvFJxEdHdtYhJFF-HUwh1KcwK20ju7w&s",
+    "position": "Team lead",
+    "gender": "male",
+    "age": 33,
+    "skills": "делегирование, пользоваться календарем, обсуждать важные вопросы"
+  },
+  {
+    "id": 4,
+    "name": "Bauer Adkins",
+    "picture": "https://visafoto.com/img/mcshem_comedian_uses_visafoto.webp",
+    "position": "CTO",
+    "gender": "male",
+    "age": 37,
+    "skills": "very important face"
+  },
+  {
+    "id": 5,
+    "name": "Day Holloway",
+    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVCpfMglhYc7GTk9Fndq5KqmDUfN0-zUWnCQ&s",
+    "position": "HR manager",
+    "gender": "male",
+    "age": 35,
+    "skills": "LinkedIn, telegram, spam, spam, spam"
+  },
+  {
+    "id": 6,
+    "name": "Austin Cochran",
+    "picture": "https://blydenukem.wordpress.com/wp-content/uploads/2014/01/itoro-passport-fixed.jpg",
+    "position": "python-develop",
+    "gender": "male",
+    "age": 26,
+    "skills": "python, html"
+  },
+  {
+    "id": 7,
+    "name": "Sheree Love",
+    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsQRqrW8qQ2hfbADF6HCSxrEfjZxpcBluv4w&s",
+    "position": "Django developer",
+    "gender": "female",
+    "age": 33,
+    "skills": "Python, Django, flask"
+  }
+]
